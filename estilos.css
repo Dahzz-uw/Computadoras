@@ -1,0 +1,198 @@
+/* Estilo general del cuerpo de la página */
+body{
+font-family: Arial, Helvetica, sans-serif;
+/* Define el tipo de letra de toda la página */
+
+background-color:#f4f4f4;
+/* Define el color de fondo de la página */
+
+margin:0;
+/* Elimina el margen por defecto del navegador */
+}
+
+/* Estilo de la tabla principal que organiza toda la página */
+table{
+width:90%;
+/* Define el ancho de la tabla al 90% de la pantalla */
+
+margin:auto;
+/* Centra la tabla horizontalmente */
+
+border-collapse:collapse;
+/* Une los bordes de la tabla para que se vean como uno solo */
+}
+
+/* Estilo general para todas las celdas de la tabla */
+td{
+padding:20px;
+/* Agrega espacio interno dentro de cada celda */
+}
+
+/* Estilo del encabezado */
+.header{
+background-color:#0a2540;
+/* Color de fondo del encabezado */
+
+color:white;
+/* Color del texto */
+
+text-align:center;
+/* Centra el texto */
+
+font-size:28px;
+/* Tamaño de letra */
+
+font-weight:bold;
+/* Hace el texto en negrita */
+}
+
+/* Estilo del menú de navegación */
+.menu{
+background-color:#1b3a57;
+/* Color de fondo del menú */
+
+text-align:center;
+/* Centra los enlaces del menú */
+}
+
+/* Estilo de los enlaces dentro del menú */
+.menu a{
+color:white;
+/* Color del texto del enlace */
+
+text-decoration:none;
+/* Quita el subrayado del enlace */
+
+margin:15px;
+/* Espacio entre cada enlace */
+
+font-weight:bold;
+/* Texto en negrita */
+}
+
+/* Efecto cuando el mouse pasa sobre el enlace */
+.menu a:hover{
+color:#ffd166;
+/* Cambia el color del enlace al pasar el mouse */
+}
+
+/* Estilo del banner */
+.banner{
+background-color:#e9ecef;
+/* Color de fondo del banner */
+
+text-align:center;
+/* Centra el texto */
+
+font-size:20px;
+/* Tamaño del texto */
+}
+
+/* Estilo del contenido principal */
+.contenido{
+background-color:white;
+/* Color de fondo del contenido principal */
+
+width:70%;
+/* El contenido ocupa el 70% del ancho */
+}
+
+/* Estilo de la barra lateral */
+.sidebar{
+background-color:#f1f1f1;
+/* Color de fondo de la barra lateral */
+
+width:30%;
+/* La barra lateral ocupa el 30% del ancho */
+}
+
+/* Estilo del pie de página */
+.footer{
+background-color:#0a2540;
+/* Color de fondo del pie de página */
+
+color:white;
+/* Color del texto */
+
+text-align:center;
+/* Centra el contenido */
+
+font-size:14px;
+/* Tamaño del texto */
+}
+table {
+    width: 95%; /* Un poco más ancho para aprovechar el espacio */
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 8px; /* Bordes redondeados para un look moderno */
+    overflow: hidden; /* Para que los bordes redondeados funcionen */
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1); /* Sombra suave para dar profundidad */
+}
+
+.header {
+    background: linear-gradient(135deg, #0a2540 0%, #1b3a57 100%); /* Degradado profesional */
+    padding: 40px;
+}
+
+/* Mejora las celdas de las 3 columnas */
+.columna-servicio {
+    border: 1px solid #eee;
+    vertical-align: top; /* Alinea el texto arriba */
+    transition: transform 0.3s; /* Efecto de movimiento */
+}
+
+.columna-servicio:hover {
+    background-color: #fcfcfc;
+    transform: translateY(-5px); /* Se eleva un poco al pasar el mouse */
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+h2 {
+    color: #0a2540;
+    border-bottom: 2px solid #ffd166; /* Subrayado decorativo */
+    padding-bottom: 10px;
+}
+
+    a {
+        display: inline-block;
+        margin-top: 20px;
+        color: white;
+        background-color: #3B4CCA;
+        padding: 12px 25px;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    a:hover {
+        background-color: #EE1515;
+        transform: translateY(-3px);
+    }
+
+/* Centra todos los títulos h2 de tu página */
+h2 {
+    text-align: center;
+    color: #0a2540;
+    font-size: 32px;
+    margin-top: 30px;
+    text-transform: capitalize; /* Asegura que la primera letra sea mayúscula */
+}
+
+td {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 15px; /* Bordes redondeados */
+    padding: 25px;
+    transition: 0.4s;
+}
+
+td:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); /* Efecto de elevación */
+}
